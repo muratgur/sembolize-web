@@ -47,8 +47,10 @@ a { color: inherit; }
 .hero {
   flex: 1;
   /* Altına tanıtım bölümü eklenince hero doğal boyuna düşüyordu; açılışta
-     ilk ekranı yine tek başına doldursun diye alt sınır konuldu. */
-  min-height: 100vh;
+     ilk ekranı doldursun diye alt sınır var. Tam 100vh değil: altındaki
+     tanıtım bölümü ekranın dibinden görünsün, sayfanın devamı olduğu
+     ilk bakışta anlaşılsın. */
+  min-height: 86vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -85,10 +87,21 @@ a { color: inherit; }
   margin-bottom: 10px;
 }
 
+.app-name {
+  font-family: "Bangers", "Segoe UI", sans-serif;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  letter-spacing: 0.04em;
+  color: var(--cream);
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+  margin-bottom: 10px;
+}
+
 .tagline {
   color: var(--cream);
   font-size: clamp(1rem, 3vw, 1.3rem);
   opacity: 0.92;
+  max-width: 30ch;
+  line-height: 1.5;
   margin-bottom: 42px;
 }
 
